@@ -257,12 +257,12 @@ public class main {
 
     public static void goUnliMenu() {
         System.out.println("\nGoUnli Promos");
-        System.out.println("[1] GoUNLI20 (₱20 / 1 Day)");
-        System.out.println("[2] GoUNLI30 (₱30 / 2 Days)");
-        System.out.println("[3] GoUNLI50 (₱50 / 3 Days)");
-        System.out.println("[4] GoUNLI95 (₱95 / 7 Days)");
-        System.out.println("[5] GoUNLI180 (₱180 / 15 Days)");
-        System.out.println("[6] GoUNLI350 (₱350 / 30 Days)");
+        System.out.println("[1] GoUNLI20 (20 / 1 Day)");
+        System.out.println("[2] GoUNLI30 (30 / 2 Days)");
+        System.out.println("[3] GoUNLI50 (50 / 3 Days)");
+        System.out.println("[4] GoUNLI95 (95 / 7 Days)");
+        System.out.println("[5] GoUNLI180 (180 / 15 Days)");
+        System.out.println("[6] GoUNLI350 (350 / 30 Days)");
         System.out.print("Choose: ");
 
         int choice = readIntSafe();
@@ -271,37 +271,37 @@ public class main {
             case 1:
                 confirmSubscription(
                         "GoUNLI20 (₱20 / 1 Day)",
-                        "Congratulations! You are subscribed to GoUNLI20 (₱20 / 1 Day) with Unli all-net calls & texts + 50 MB data."
+                        "Congratulations! You are subscribed to GoUNLI20 (20 / 1 Day) with Unli all-net calls & texts + 50 MB data."
                 );
                 break;
             case 2:
                 confirmSubscription(
                         "GoUNLI30 (₱30 / 2 Days)",
-                        "Congratulations! You are subscribed to GoUNLI30 (₱30 / 2 Days) with Unli all-net calls & texts + 100 MB data."
+                        "Congratulations! You are subscribed to GoUNLI30 (30 / 2 Days) with Unli all-net calls & texts + 100 MB data."
                 );
                 break;
             case 3:
                 confirmSubscription(
                      "GoUNLI50 (₱50 / 3 Days)",
-                      "Congratulations! You are subscribed to GoUNLI50 (₱50 / 3 Days) with Unli all-net calls & texts + 500 MB data."
+                      "Congratulations! You are subscribed to GoUNLI50 (50 / 3 Days) with Unli all-net calls & texts + 500 MB data."
                 );
                 break;
             case 4:
                 confirmSubscription(
                         "GoUNLI95 (₱95 / 7 Days)",
-                        "Congratulations! You are subscribed to GoUNLI95 (₱95 / 7 Days) with Unli all-net calls & texts + 1 GB data."
+                        "Congratulations! You are subscribed to GoUNLI95 (95 / 7 Days) with Unli all-net calls & texts + 1 GB data."
                 );
                 break;
             case 5:
                 confirmSubscription(
                         "GoUNLI180 (₱180 / 15 Days)",
-                        "Congratulations! You are subscribed to GoUNLI180 (₱180 / 15 Days): Unli all-net calls & texts + 2 GB data."
+                        "Congratulations! You are subscribed to GoUNLI180 (180 / 15 Days): Unli all-net calls & texts + 2 GB data."
                 );
                 break;
             case 6:
                 confirmSubscription(
                         "GoUNLI350 (₱350 / 30 Days)",
-                        "Congratulations! You are subscribed to GoUNLI350 (₱350 / 30 Days) with Unli all-net calls & texts + 3 GB data."
+                        "Congratulations! You are subscribed to GoUNLI350 (350 / 30 Days) with Unli all-net calls & texts + 3 GB data."
                 );
                 break;
             default:
